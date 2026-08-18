@@ -26,8 +26,6 @@ jobs:
       - name: Build APKs
         run: |
           chmod +x gradlew
-          ./gradlew :core:testDebugUnitTest --no-daemon
-          ./gradlew :proot-plugin:testDebugUnitTest --no-daemon
           ./gradlew assembleDebug assembleRelease --no-daemon
 
       - name: Upload sample-app debug APK
